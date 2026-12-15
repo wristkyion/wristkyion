@@ -1,7 +1,7 @@
 # wristkyion page ᰍ ݃ ݁ᣟ݂
 <p align="center">
   <img
-    src="assets/banner.gif"
+    src="assets/banners.gif"
     width="100%"
     alt="fvck me.."
   />
