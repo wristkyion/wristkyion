@@ -1,14 +1,14 @@
 # wristkyion page ᰍ ݃ ݁ᣟ݂
 <p align="center">
   <img
-    src="assets/banners.gif"
+    src="assets/banner.gif"
     width="100%"
     alt="fvck me.."
   />
 </p>
 
 <a href="https://wristkyion.github.io/index.html" target="_blank">
-	<img align="right" width="400" alt="" src="assets/pic.jpg" />
+	<img align="right" width="400" alt="" src="assets/picture.jpg" />
 </a>
 
 I'm a beginner programmer and indie developer from Indonesia. I enjoy building things, exploring new ideas, and learning more about software development. There's still a lot I don't know, but I'm slowly finding my way through it.
