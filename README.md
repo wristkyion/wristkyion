@@ -1,4 +1,11 @@
 # wristkyion page ᰍ ݃ ݁ᣟ݂
+<p align="center">
+  <img
+    src="assets/banner.gif"
+    width="100%"
+    alt="fvck me.."
+  />
+</p>
 
 <a href="https://wristkyion.github.io/index.html" target="_blank">
 	<img align="right" width="400" alt="" src="assets/pic.jpg" />
@@ -104,92 +111,23 @@ Feel free to take a look around. I hope you find something interesting here. �
 </p>
 
 <p align="center">
-  <strong>A collection of things I'm building and experimenting with.</strong>
+  <strong>My Projects & Repositories.</strong>
 </p>
 
-<div align="center">
+<p align="center">
+Most of my work consists of small experiments, personal projects, and ideas that I enjoy turning into something useful. Some are still in development, while others are simply projects I've built along the way as part of my learning journey.
 
-<table>
-<tr>
-<td width="90" align="center">
-<img src="assets/arca-logo.png" width="80" />
-</td>
-<td>
+<p align="center">
+I like exploring different technologies, experimenting with new concepts, and creating things at my own pace. Every repository represents a little part of what I've learned, built, and discovered.
 
-**Arca Launcher**
-A custom Minecraft launcher built with Tauri, Rust, React, and TypeScript.
+<p align="center">
+All of my projects, experiments, and archived work are collected in my GitHub repositories. Feel free to explore them and see what I've been working on!
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-FFC131?style=flat-square&logo=tauri&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white)
-[![Explore Repository](https://img.shields.io/badge/Explore_Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/wristkyion/Arca-Launcher)
-
-</td>
-</tr>
-<tr><td colspan="2" height="10"></td></tr>
-<tr>
-<td width="90" align="center">
-<img src="assets/deq-logo.png" width="80" />
-</td>
-<td>
-
-**Deq (Dashboard)**
-A minimalist, local-first desktop dashboard for personal stats, projects, and more.
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-FFC131?style=flat-square&logo=tauri&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white)
-[![Explore Repository](https://img.shields.io/badge/Explore_Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/wristkyion/deq)
-
-</td>
-</tr>
-<tr><td colspan="2" height="10"></td></tr>
-<tr>
-<td width="90" align="center">
-<img src="assets/deq-logo.png" width="80" />
-</td>
-<td>
-
-**Akeru**
-A local, self-hosted character chat app, similar to Character.AI. Run it on your own PC.
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![pnpm](https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white)
-[![Explore Repository](https://img.shields.io/badge/Explore_Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/wristkyion/akeru)
-
-</td>
-</tr>
-</tr>
-<tr><td colspan="2" height="10"></td></tr>
-<tr>
-<td width="90" align="center">
-<img src="assets/deq-logo.png" width="80" />
-</td>
-<td>
-
-**Yomiki-manga-reader**
-A desktop manga library and reader built with Vite + Tauri.
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-FFC131?style=flat-square&logo=tauri&logoColor=black)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white)
-[![Explore Repository](https://img.shields.io/badge/Explore_Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/wristkyion/yomiki-manga-reader)
-
-</td>
-</tr>
-</table>
-
-</div> 
-
+<p align="center">
+  <a href="https://github.com/wristkyion?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" height="80" width="600" alt="Explore My Repositories" />
+  </a>
+</p>
 
 
 <p align="center">
@@ -247,7 +185,7 @@ A desktop manga library and reader built with Vite + Tauri.
 </p>
 
 <p align="center">
-  <i>""Oh... you made it all the way here. Thank you for visiting.""</i>
+  <i>"Oh... you made it all the way here. Thank you for visiting."</i>
   <br />
   𖦹 Made with curiosity, little ideas, and a quiet passion for creating.
 </p>
